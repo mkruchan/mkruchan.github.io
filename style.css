@@ -58,7 +58,7 @@ main { padding: 0 var(--gutter); }
 
 /* Sections */
 .cases, .about { padding: clamp(2.5rem, 7vh, 4.5rem) 0; }
-.cases h2, .about h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
+.cases h2, .about h2, .services h2, .contact h2 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
 .cases__lede { color: var(--muted); max-width: var(--measure); margin: 0.5rem 0 2rem; }
 .about p { max-width: var(--measure); margin-top: 1rem; }
 
@@ -131,3 +131,12 @@ main { padding: 0 var(--gutter); }
   .evidence, .study__next, .study__tags { margin-left: 0; }
   .case__trace span + span::before { width: 1rem; }
 }
+
+/* Services: three offers, each tied to the cases that prove it. */
+.services { padding: clamp(2.5rem, 7vh, 4.5rem) 0; border-bottom: 1px solid var(--rule); }
+.services__list { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2rem 3rem; }
+.service { border-top: 2px solid var(--ink); padding-top: 1rem; max-width: 40ch; }
+.service__title { margin: 0 0 0.5rem; font-size: 1.25rem; line-height: 1.2; }
+.service__proof { color: var(--muted); font-size: 0.9375rem; margin: 0; }
+.contact { padding: clamp(2.5rem, 7vh, 4.5rem) 0; }
+.contact h2 { margin-bottom: 1rem; }
